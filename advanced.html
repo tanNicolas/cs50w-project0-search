@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.png">
+    <title>Advanced Search</title>
+    <style>
+        #table-search input {
+            width: 100%;
+            height: 30px;
+            box-sizing: border-box;
+        }
+
+        #table-search td {
+            padding-bottom: 10px;
+            padding-top: 10px;
+        }
+
+        .descriptor {
+            font-size: 12px;
+            padding-left: 10px;
+        }
+
+        div#title-search {
+            margin-top: 20px;
+            margin-bottom: 20px;
+            margin-left: 20px;
+            color: #f28b82;
+            margin-left: 20px;
+            font-size: x-large;
+        }
+
+        div#search-container {
+            margin: 20px;
+        }
+
+        table#table-search {
+            width: 100%;
+            table-layout: fixed;
+            border-collapse: separate;
+            border-spacing: 10px 25px;
+            text-align: left;
+        }
+
+        button#advanced-search-button {
+            margin-top: 10px;
+            padding: 8px;
+            margin-left: 5px;
+            margin-right: 5px;
+            background-color: #3079ed;
+            float: right;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="navbar">
+        <a href="index.html">
+            Google Search
+        </a>
+    </div>
+    <hr>
+    <div id="title-search"><b>Advanced Search</b></div>
+    <hr>
+    <div id="search-container">
+        <form action="https://www.google.com/search">
+            <table id="table-search">
+                <thead>
+                    <tr>
+                        <th style="width: 13%;">Find pages with...</th>
+                        <th></th>
+                        <th style="width: 2%;"></th> <!-- minimal width only for the word "to" -->
+                        <th></th>
+                        <th style="width: 20%; padding-left: 10px;">To do this in the search box.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td> all these words: </td>
+                        <td colspan="3"><input type="text" name="as_q"></td>
+                        <td class="descriptor">Type the important words: <b>tri-colour rat terrier</b></td>
+                    </tr>
+                    <tr>
+                        <td> this exact word or phrase:</td>
+                        <td colspan="3"><input type="text" name="as_epq"></td>
+                        <td class="descriptor">Put exact words in quotes: <b>"rat terrier"</b></td>
+                    </tr>
+                    <tr>
+                        <td> any of these words: </td>
+                        <td colspan="3"><input type="text" name="as_oq"></td>
+                        <td class="descriptor">
+                            Type OR between all the words you want: <b>miniature OR standard</b>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td> none of these words: </td>
+                        <td colspan="3"><input type="text" name="as_eq"></td>
+                        <td class="descriptor">
+                            Put a minus sign just before words that you don't want: <b>-rodent, -"Jack Russell"</b>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td> numbers ranging from: </td>
+                        <td><input type="text" name="as_nlo"></td>
+                        <td>to</td> <!-- 2% minimal width only for the word "to" -->
+                        <td><input type="text" name="as_nhi"></td>
+                        <td class="descriptor">Put two full stops between the numbers and add a unit of measurement:
+                            <b>10..35kg, $300..$500, 2010..2011</b>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td>
+                            <button type="submit" id="advanced-search-button"><b>Advanced Search</b></button>
+                        </td>
+                        <td></td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </form>
+    </div>
+</body>
+
+</html>
