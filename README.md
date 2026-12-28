@@ -1,10 +1,11 @@
-# CS50W Project 0 — Search
+# CS50W Project 0: Search
 
 A front-end replica of Google's search pages, built with plain HTML and CSS as
-part of [CS50's Web Programming with Python and JavaScript](https://cs50.harvard.edu/web/).  
-You can visit a hosted version on AWS S3 [here](https://cs50w-project0-search.s3.us-east-1.amazonaws.com/index.html).
+part of [CS50's Web Programming with Python and JavaScript](https://cs50.harvard.edu/web/).
 
 > **Specification:** <https://cs50.harvard.edu/web/projects/0/search/>
+
+You can visit a hosted version on AWS S3 [here](https://cs50w-project0-search.s3.us-east-1.amazonaws.com/index.html).
 
 ## Demo
 
